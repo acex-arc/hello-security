@@ -22,6 +22,3 @@ while True:
     else:
         print(f"ถูกต้อง! ใช้ไป {tries} ครั้ง")
         break
-    tries = 5
-print("ใช้ไป {tries} ครั้ง")
-print(f"ใช้ไป {tries} ครั้ง")
